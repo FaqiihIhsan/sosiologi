@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz IPS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div id="score-box">Skor: 0</div>
+    <h1>Quiz IPS</h1>
+
+    <!-- START SCREEN -->
+    <div id="start-screen">
+        <input type="text" id="student-name" placeholder="Masukkan Nama">
+        <input type="text" id="student-class" placeholder="Masukkan Kelas">
+        <button id="start-btn">Mulai Quiz</button>
+    </div>
+
+    <!-- QUIZ -->
+    <div id="quiz-content" class="hidden">
+        <p id="question"></p>
+        <div id="answers"></div>
+    </div>
+
+    <!-- RESULT -->
+    <div id="result-screen" class="hidden">
+        <p id="final-score"></p>
+        <button id="restart-btn" class="result-btn">🔁 Main Lagi</button>
+        <button id="exit-btn" class="result-btn exit">❌ Keluar</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

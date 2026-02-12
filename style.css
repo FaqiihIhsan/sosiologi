@@ -1,0 +1,182 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #111827,
+        #020617
+    );
+
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.container {
+    position: relative;
+
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+
+    border-radius: 16px;
+    padding: 24px;
+    width: 100%;
+    max-width: 420px;
+
+    border: 1px solid rgba(99, 102, 241, 0.35);
+
+    box-shadow:
+        0 0 0 1px rgba(56, 189, 248, 0.25),
+        0 20px 40px rgba(0, 0, 0, 0.6),
+        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+
+h1 {
+    color: #4a4aef;
+    font-size: 26px;
+}
+
+h2 {
+    font-size: 18px;
+}
+
+p {
+    font-size: 14px;
+    color: white;
+    text-align: center;
+}
+
+#question {
+    color: #ffffff;      /* teks putih */
+    font-size: 16px;     /* sedikit lebih besar dari p biasa */
+    line-height: 1.6;
+    text-align: center;
+    margin: 20px 0;
+}
+
+
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #4a4aef;
+    color: white;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* tombol jawaban */
+.options button {
+    background: #f3f3f3;
+    color: #333;
+}
+
+.options button:hover {
+    background: #dcdcff;
+}
+
+/* sembunyikan layar */
+.hidden {
+    display: none;
+}
+
+#score-box {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #4a4aef;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.result-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #4caf50;
+    color: white;
+}
+
+.result-btn.exit {
+    background: #f44336;
+}
+
+.answer-btn.correct {
+    background: #4caf50;
+    color: white;
+}
+
+.answer-btn.wrong {
+    background: #f44336;
+    color: white;
+}
+
+.answer-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.9;
+}
+
+#quiz-content {
+    transition: all 0.4s ease;
+}
+
+.fade-out {
+    opacity: 0;
+    transform: translateX(-20px);
+}
+
+.fade-in {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+#start-screen {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+#start-screen input {
+    width: 100%;
+    max-width: 280px;   /* biar nggak kepanjangan */
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+#start-screen button {
+    width: 100%;
+    max-width: 280px;   /* samain sama input */
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #ff9800;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
